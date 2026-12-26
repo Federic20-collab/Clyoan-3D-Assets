@@ -1,0 +1,16 @@
+FOREST TREES   /   PUBLIC EDITION 03
+
+Twelve trees and one cactus
+For the complete set use Forest-Trees-E03-Public.zip.
+For one model use its self-contained archive in Individual trees.
+Each archive includes editable Blender and static GLB files, textures,
+two preview images per model, documentation and verification files.
+
+Public license record.pdf contains portraits, model revisions, geometry
+and SHA-256 values for the public models. It is also in the combined ZIP.
+Original artwork and data use CC0-1.0 to the extent of rights held.
+The standalone verifier uses 0BSD. Original guide and register content
+use CC0-1.0 to the extent of rights held.
+
+Compare each archive with SHA256SUMS.txt before opening. Preserve a
+separate trusted copy of that list. See README.txt in the extracted ZIP.

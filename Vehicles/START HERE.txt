@@ -1,0 +1,10 @@
+VEHICLES    /    PUBLIC EDITION 01    /    21 DECEMBER 2026
+
+This first edition contains one vehicle. Both ZIPs have identical contents.
+Choose Vehicles-R1-Public.zip for the collection or Individual vehicles/
+SUV-06-Public.zip for the individual asset. Either one is sufficient.
+
+Open Public license record.pdf for the illustrated guide. The original art
+and data use CC0-1.0 within rights held. VERIFY.py uses 0BSD. Each ZIP
+contains the terms, manifest, model register and verification instructions.
+Compare the ZIP with SHA256SUMS.txt before extraction.

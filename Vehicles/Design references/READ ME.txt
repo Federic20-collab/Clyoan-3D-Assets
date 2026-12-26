@@ -1,0 +1,40 @@
+CLYOAN    /    VEHICLES    /    REFERENCE GALLERY
+
+Open OPEN GALLERY.html in a browser. Keep this folder together.
+Read REFERENCE TERMS.txt before reusing the reference material.
+ChatGPT contains the original signed PNGs. Previews contains unchanged
+renders from the public model package. Select an image for full size.
+
+Project credit     Clyoan, declared by the project owner
+Reference images   ChatGPT (gpt-image), AI-generated
+Image signer       OpenAI Media Service
+Model package      Vehicles-R1-Public.zip
+Package SHA-256    58f4acdb36301642b2adb717ce973724837a8d25a270abeacdbf7bea6da68dec
+
+Image origins.csv records each image, its role and its SHA-256.
+Asset links.csv connects each GLB to the individual and combined ZIPs,
+their digests, the corresponding image IDs and the released preview.
+First reference times.csv records the relevant chat request, image
+prompt and Codex event times for the earliest linked gallery image
+per design. One shared sheet can appear under several designs.
+Some requests are replies to an earlier draft. The surrounding
+conversation and private attachments remain outside this gallery.
+
+Timing uses UTC, with milliseconds as recorded by Codex. Generation
+is the image event duration. Chat to result runs from the relevant
+message to image completion. It includes preparation and may include
+other work. These are elapsed times for individual images. They cannot
+be added to determine modeling time, costs or total project time.
+
+The recorded creation time in each PNG is a separate source. Signature
+and image binding checks passed locally. The timestamp chain was
+untrusted. These checks do not prove personal authorship, ownership,
+government acceptance or the accuracy of local chat clocks.
+
+The model packages keep their original license scopes. Their released
+previews use CC0-1.0 within rights held. The 0BSD term covers the
+independent verification script in the model ZIPs. This companion
+makes no additional rights grant for the ChatGPT images, requests,
+prompts or reference records. Third-party rights remain unaffected.
+SHA256SUMS.txt in this folder covers the gallery except the list itself.
+The model packages and their existing checksum lists are unchanged.

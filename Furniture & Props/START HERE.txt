@@ -1,0 +1,29 @@
+FURNITURE & PROPS    /    PUBLIC EDITION 04
+
+Choose Furniture-and-Props-R4-Public.zip for all six assets.
+Individual assets/ contains a separate complete ZIP for each model.
+You only need one download for a given asset.
+
+01   IRONVAULT M-420        Static and animated
+02   Weathered Door 02      Static and animated
+03   Walnut Door 03         Static and animated
+04   Library Bookcase 04    Static, revision 04
+05   Walnut Table 05        Static, revision 03
+06   Walnut Chair 01B       Static, revision 02
+
+The bookcase and the combined archive are edition 04. The table
+retains edition 03 and the chair retains edition 02. The safe and
+both doors keep their original edition 01 packages.
+
+The illustrated license record shows each design and lists model IDs.
+The combined ZIP adds two views of the dining set. The table and chair
+are separate models. Each ZIP contains the Blender and GLB files,
+material maps, previews, instructions, origins and full license texts.
+
+Compare the ZIP with SHA256SUMS.txt before use. Save its digest separately.
+Extract to an empty folder and read README.txt and LICENSE.txt.
+The assets work without running any scripts.
+
+Original artwork, data, this guide and original records use CC0-1.0 to
+the extent rights are held. The optional VERIFY.py checker uses 0BSD.
+No private archive is needed.

@@ -1,0 +1,41 @@
+FICTIONAL GAME PROPS    /    PUBLIC EDITION 01
+VORAN R5   +   KORVEN KSR-7 R6.6 AND HOLOGRAPHIC SIGHT
+
+For both models, choose Guns-R1-Public.zip.
+For one, choose the matching ZIP in Individual guns.
+KORVEN includes the sight as an independent asset and mounted variant.
+Every ZIP contains its own illustrated license record, source models,
+textures, previews, clip guide, provenance, manifest, model register,
+license texts, checksums and standalone integrity checker.
+
+Compare the ZIP with SHA256SUMS.txt before use. Retain the digest
+separately. After extraction, see README.txt and LICENSE.txt.
+Original art, data, this guide and the accompanying records use
+CC0-1.0 to the extent rights are held. VERIFY.py uses 0BSD.
+No private development archive is needed.
+
+EDITION 01    /    DOCUMENTATION UPDATE
+
+Model register.csv beside this guide lists every model and editable
+scene in the combined ZIP. Its 23 entries comprise 13 GLBs and 10
+Blender files. Each path and digest also applies to the matching
+individual ZIP. The register inside each ZIP is organized by GLB.
+
+KORVEN R6.6 - Views.blend is an inspection and playback layout.
+It has its own file digest and no separate GLB. The two individual
+license PDFs share a collection-level subject field. Use the model
+name, package filename and manifest to identify their scope.
+
+The models were made in an AI-assisted design workflow with editable
+scene sources. Each model folder has a written guide and a count record
+prepared from the edition's documentation and recorded model checks.
+See PROVENANCE.txt and LICENSE.txt inside the selected ZIP for scope.
+The existing packages have not been rebuilt. VERIFY.py checks file
+hashes. To check the manifest too, compare each listed path, size and
+SHA-256 with the corresponding ZIP member.
+
+Original material and these companion records use CC0-1.0 within the
+rights held by the contributor. The standalone checker uses 0BSD.
+Other rights and third-party terms remain separate.
+https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
+https://opensource.org/license/0bsd

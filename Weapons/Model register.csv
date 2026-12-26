@@ -1,0 +1,24 @@
+﻿Asset,Variant,Role,File in ZIP,Objects,Vertices,Vertex basis,Triangles,Clips,Clip names,SHA-256
+KORVEN KSR-7 R6.6,Mounted,Inspection and playback scene,Guns/KORVEN/KORVEN R6.6 - Views.blend,113,4168,Editable,7894,8,Assembly | ContinuousFire | Control | Cover | Fire | Lever | Magazine | Reload,49b98ecb0ef30f50bf69f6207c7ed0e80ffd666128c4ee0c9f7aaff42067c0e5
+KORVEN KSR-7 R6.6,Optic,Editable scene,Guns/KORVEN/KORVEN_Holo_R6.6.blend,18,402,Editable,698,0,,59640a192500e0c3a6befd580e6ec0a67a45bcd4387d2458129d1d2bef0290d5
+KORVEN KSR-7 R6.6,Optic,Game model,Guns/KORVEN/KORVEN_Holo_R6.6.glb,18,780,GLB,698,0,,bc732bf24cea0f8606863cd16885c93905b9e80b99452870e7dcc69845cfce0d
+KORVEN KSR-7 R6.6,Bare,Editable scene,Guns/KORVEN/KORVEN_KSR-7_R6.6.blend,95,3766,Editable,7196,0,,9fa3fa5f77cb0eb8f7cd0d127af7c7004da036e2f86f735b4d08652f8c3f2cef
+KORVEN KSR-7 R6.6,Bare,Game model,Guns/KORVEN/KORVEN_KSR-7_R6.6.glb,95,7219,GLB,7196,0,,39a5cca6ecd07f182fc025275224a4d04de648f28d1b69556184dd0484c19b26
+KORVEN KSR-7 R6.6,Bare,Editable scene,Guns/KORVEN/KORVEN_KSR-7_R6.6_Animated.blend,95,3766,Editable,7196,8,Assembly | ContinuousFire | Control | Cover | Fire | Lever | Magazine | Reload,3f4d40ce5a05870f3323e710d3c5fa0972e8400618225c868308ef5c7ed3ac98
+KORVEN KSR-7 R6.6,Bare,Game model,Guns/KORVEN/KORVEN_KSR-7_R6.6_Animated.glb,95,7219,GLB,7196,8,ContinuousFire | Lever | Control | Cover | Magazine | Assembly | Fire | Reload,364dcc29efa1244880a0695d85f27dd8f4f97d196ed101912d7e483119247c4a
+KORVEN KSR-7 R6.6,Mounted,Editable scene,Guns/KORVEN/KORVEN_KSR-7_R6.6_Holo.blend,113,4168,Editable,7894,0,,5632c46c14026f0c44e73524eef2645cfee59aa7646c4e6c8afb18ca29821e6f
+KORVEN KSR-7 R6.6,Mounted,Game model,Guns/KORVEN/KORVEN_KSR-7_R6.6_Holo.glb,113,7999,GLB,7894,0,,c02a2ab8bbe100ba3ffa1f224a7289ccc10afa64e08a3a14d4bcc2feefc410f2
+KORVEN KSR-7 R6.6,Mounted,Editable scene,Guns/KORVEN/KORVEN_KSR-7_R6.6_Holo_Animated.blend,113,4168,Editable,7894,8,Assembly | ContinuousFire | Control | Cover | Fire | Lever | Magazine | Reload,261083d9d49492c86a8db157f3d2c38acd65b24ee2bb868253af31f9c8730916
+KORVEN KSR-7 R6.6,Mounted,Game model,Guns/KORVEN/KORVEN_KSR-7_R6.6_Holo_Animated.glb,113,7999,GLB,7894,8,ContinuousFire | Lever | Control | Cover | Magazine | Assembly | Fire | Reload,8ed176627062f028b9e6326c37b333d991f6fbee936265f024f392982d457a04
+KORVEN KSR-7 R6.6,Lite Bare,Game model,Guns/KORVEN/Lite/KORVEN_KSR-7_R6.6.glb,95,7219,GLB,7196,0,,56f00ef39f7b79567c9d08a42d82d040b0dddc54d65e9b9d1bd6d083a077f902
+KORVEN KSR-7 R6.6,Lite Bare,Game model,Guns/KORVEN/Lite/KORVEN_KSR-7_R6.6_Animated.glb,95,7219,GLB,7196,8,ContinuousFire | Lever | Control | Cover | Magazine | Assembly | Fire | Reload,c4c01ec8802f264ecfa2630007f86298616368d772b917153a13f9545f942e68
+KORVEN KSR-7 R6.6,Lite Mounted,Game model,Guns/KORVEN/Lite/KORVEN_KSR-7_R6.6_Holo.glb,113,7999,GLB,7894,0,,cc78dfa44e3cc3cb3d6096b3b03a1e1e94de07883c1a0f501152bd7bfb1d2bf0
+KORVEN KSR-7 R6.6,Lite Mounted,Game model,Guns/KORVEN/Lite/KORVEN_KSR-7_R6.6_Holo_Animated.glb,113,7999,GLB,7894,8,ContinuousFire | Lever | Control | Cover | Magazine | Assembly | Fire | Reload,f38b900f05dafaaf68bb4f3d090039b5814dbc119416adebbec836239fef2695
+VORAN R5,Detail,Editable scene,Guns/VORAN/Detail/Voran.blend,29,4660,Editable,9216,0,,73fb8f5836af9ab4661ee192046d39d74208fd9b70a5462bdc289b48a8b6cd1c
+VORAN R5,Detail,Game model,Guns/VORAN/Detail/Voran.glb,29,5989,GLB,9216,0,,923e3dc08fc888c04262a6b905fc46337f8c1fa9bd82d7052b80bbb2a69b3eb5
+VORAN R5,Detail,Editable scene,Guns/VORAN/Detail/Voran_Animated.blend,29,4660,Editable,9216,4,Magazine | Parts | Slide | Trigger,5e5819f5a365d9cd02d68800006627e6140683207ad9270f15c6ea61e26322aa
+VORAN R5,Detail,Game model,Guns/VORAN/Detail/Voran_Animated.glb,29,5989,GLB,9216,4,Slide | Trigger | Magazine | Parts,4b5fcc32cc8e0b36cf2575a19b3d59e404ae430f38839f4c0efab7fdca266c37
+VORAN R5,Game,Editable scene,Guns/VORAN/Voran.blend,29,3050,Editable,5996,0,,3233ee466898d7c8e5bf972e49a8aa8752e1421f9b4303b1e6a876cb583d4ef1
+VORAN R5,Game,Game model,Guns/VORAN/Voran.glb,29,5764,GLB,5996,0,,cce4bc232970ebc284b6d179bece440bb212fb11c5290216a857167435b357f3
+VORAN R5,Game,Editable scene,Guns/VORAN/Voran_Animated.blend,29,3050,Editable,5996,4,Magazine | Parts | Slide | Trigger,e433c52205f4c1c75c9297659b2a38131afd9e1d8a6b9c840fa37daecaf69109
+VORAN R5,Game,Game model,Guns/VORAN/Voran_Animated.glb,29,5764,GLB,5996,4,Slide | Trigger | Magazine | Parts,c9961008b9d254f1da5b524410b3b57d0d19148e0d76e3ecb6085dd47b4be866

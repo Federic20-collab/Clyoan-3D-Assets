@@ -1,0 +1,35 @@
+CLYOAN    /    WEAPONS    /    REFERENCE TERMS
+Applies to the separate Design references folder only.
+
+Project credit     Clyoan (project owner's chosen public credit)
+Image generation   ChatGPT (gpt-image)
+PNG signer         OpenAI Media Service
+Purpose            Visual design history and comparison
+
+ChatGPT/*.png
+These AI-generated concepts and comparison images retain embedded
+Content Credentials. They show visual direction. The project produced
+the released texture maps procedurally. A reference image can depict
+unselected objects, markings or details absent from the model.
+
+The model package's CC0 and 0BSD terms do not grant rights to the
+reference PNGs, chat excerpts, prompts, timing records or gallery files.
+No additional permission to redistribute or adapt those materials is
+offered here. Existing rights and lawful exceptions remain unaffected.
+Check permissions separately before reusing them.
+
+Previews/*.png
+These copies retain the terms recorded for their original release
+members. See Asset links.csv and each ZIP's MANIFEST.csv. CC0-1.0
+covers the released previews within rights held. 0BSD applies to the
+independent VERIFY.py utility in the model ZIPs.
+
+Identity and verification
+The service signature concerns the reference image. Clyoan is a
+self-declared project credit. The credentials do not verify human
+authorship, ownership, uniqueness, legal clearance or the Codex timings.
+The original image timestamp chain remains unresolved. A later receipt
+for a release manifest can date that snapshot only.
+
+No affiliation, endorsement or clearance of marks, product shapes or
+third-party content is claimed. This notice does not change any ZIP.
