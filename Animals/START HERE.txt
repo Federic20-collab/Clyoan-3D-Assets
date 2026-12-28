@@ -1,0 +1,11 @@
+ANIMALS    /    PUBLIC EDITION 01    /    CLYOAN    /    26 DECEMBER 2026
+
+Wolf 01 is the first animal. It is a static northern timber wolf.
+Choose either Animals-R1-Public.zip or Individual animals/Wolf-01-Public.zip.
+Both contain the same GLB, editable Blender file, three maps, four studio
+views, measurements and documentation. Extract only one ZIP per folder.
+
+Open Public license record.pdf for illustrated details. Listed original
+art and data use CC0-1.0 within rights held. VERIFY.py uses 0BSD.
+Check the archive against SHA256SUMS.txt before extraction. Follow the
+instructions in README.txt for the offline check and material setup.
