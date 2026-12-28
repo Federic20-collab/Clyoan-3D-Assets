@@ -52,7 +52,9 @@ Each category also has a checksum list for the ZIPs inside the download. [Animal
 
 ## Licenses
 
-Clyoan applies **CC0 1.0** to the original art and data identified in each package, to the extent of the rights held. The optional `VERIFY.py` utility uses **0BSD**. See the package’s `LICENSE.txt`, `MANIFEST.csv` and `PROVENANCE.txt` for file-level details and information about AI assistance.
+The default for this repository is [CC0 1.0 Universal](LICENSE). Clyoan dedicates the original artwork, data and documentation in this repository to the public domain to the extent of the rights Clyoan holds. Separate notices take precedence for the materials they cover.
+
+The optional `VERIFY.py` utility in the release packages uses **0BSD**. Each package’s `LICENSE.txt`, `MANIFEST.csv` and `PROVENANCE.txt` describe the terms for individual files and the use of AI assistance. Third-party materials and license texts retain their own terms.
 
 The design galleries include AI-generated concepts and reference records with separate terms. Check the relevant notice before reusing those materials.
 
